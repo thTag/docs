@@ -30,8 +30,8 @@ importers:
         specifier: ^1.1.2
         version: 1.1.2
       mermaid:
-        specifier: ^12.3.0
-        version: 12.3.0
+        specifier: ^12.4.1
+        version: 12.4.1
       pagefind:
         specifier: ^1.6.0
         version: 1.6.0
@@ -43,7 +43,7 @@ importers:
         version: 2.0.0-alpha.21(less@4.9.1(supports-color@7.2.0))(postcss@8.5.31)(typescript@6.0.3)
       vitepress-mermaid-renderer:
         specifier: ^1.2.3
-        version: 1.2.3(mermaid@12.3.0)(vue@3.5.44(typescript@6.0.3))
+        version: 1.2.3(mermaid@12.4.1)(vue@3.5.44(typescript@6.0.3))
       vitepress-plugin-51la:
         specifier: ^0.1.3
         version: 0.1.3(vitepress@2.0.0-alpha.21(less@4.9.1(supports-color@7.2.0))(postcss@8.5.31)(typescript@6.0.3))
@@ -2279,8 +2279,8 @@ packages:
     resolution: {integrity: sha512-8q7VEgMJW4J8tcfVPy8g09NcQwZdbwFEqhe/WZkoIzjn/3TGDwtOCYtXGxA3O8tPzpczCCDgv+P2P5y00ZJOOg==}
     engines: {node: '>= 8'}
 
-  mermaid@12.3.0:
-    resolution: {integrity: sha512-4113TdXeLAsMruJ79OpFL5O8+LTFXhQqZ260rF3tgUmiNAtRm4Uume04I+65PRN6yZ69J4f8rVYWW8zRk65UYw==}
+  mermaid@12.4.1:
+    resolution: {integrity: sha512-8uCLCSeow+N6CrNzAB54lbNFipC1DOPXZeOTeSlfvJaNUohg0A9eebmJNxs4Ik/OyEDqmF2thvyCzkwkmNnTtg==}
     engines: {node: '>=22.12.0'}
 
   micromark-core-commonmark@2.0.4:
@@ -5461,7 +5461,7 @@ snapshots:
 
   merge2@1.4.1: {}
 
-  mermaid@12.3.0:
+  mermaid@12.4.1:
     dependencies:
       '@braintree/sanitize-url': 7.1.2
       '@iconify/utils': 3.1.7
@@ -6424,9 +6424,9 @@ snapshots:
       fsevents: 2.3.3
       less: 4.9.1(supports-color@7.2.0)
 
-  vitepress-mermaid-renderer@1.2.3(mermaid@12.3.0)(vue@3.5.44(typescript@6.0.3)):
+  vitepress-mermaid-renderer@1.2.3(mermaid@12.4.1)(vue@3.5.44(typescript@6.0.3)):
     dependencies:
-      mermaid: 12.3.0
+      mermaid: 12.4.1
       vue: 3.5.44(typescript@6.0.3)
 
   vitepress-plugin-51la@0.1.3(vitepress@2.0.0-alpha.21(less@4.9.1(supports-color@7.2.0))(postcss@8.5.31)(typescript@6.0.3)):
