@@ -42,8 +42,8 @@ importers:
         specifier: 2.0.0-alpha.21
         version: 2.0.0-alpha.21(less@4.9.1(supports-color@7.2.0))(postcss@8.5.31)(typescript@6.0.3)
       vitepress-mermaid-renderer:
-        specifier: ^1.2.3
-        version: 1.2.3(mermaid@13.0.0)(vue@3.5.44(typescript@6.0.3))
+        specifier: ^1.3.0
+        version: 1.3.0(mermaid@13.0.0)(vue@3.5.44(typescript@6.0.3))
       vitepress-plugin-51la:
         specifier: ^0.1.3
         version: 0.1.3(vitepress@2.0.0-alpha.21(less@4.9.1(supports-color@7.2.0))(postcss@8.5.31)(typescript@6.0.3))
@@ -2754,6 +2754,10 @@ packages:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
     engines: {node: '>= 0.8.0'}
 
+  type-fest@4.41.0:
+    resolution: {integrity: sha512-TeTSQ6H5YHvpqVwBRcnLDCBnDOHWYu7IvGbHT6N8AOymcr9PJGjc1GTtiWZTYg0NCgYwvnYWEkVChQAr9bjfwA==}
+    engines: {node: '>=16'}
+
   typed-array-buffer@1.0.3:
     resolution: {integrity: sha512-nAYYwfY3qnzX30IkA6AQZjVbtK6duGontcQm1WSG1MD94YLqK0515GNApXkoxKOWMusVssAHWLh9SeaoefYFGw==}
     engines: {node: '>= 0.4'}
@@ -2919,12 +2923,12 @@ packages:
       yaml:
         optional: true
 
-  vitepress-mermaid-renderer@1.2.3:
-    resolution: {integrity: sha512-qcUM8CPLZSH920rAQctUPKwkbp+Pxc/ZnO6m1ne3k0Vyx/1T0svMlCfgH55ylVFHZgAiL70/OxR0TYDOyx8rKw==}
+  vitepress-mermaid-renderer@1.3.0:
+    resolution: {integrity: sha512-JtKXwXq4poNFL9GjY5lk/KBEPi7SMIXAQJo0O5rKEPU70+JAYbTNQl9JcYpD3CuYIBzrPT6AmQlEoDk9LPzM0w==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
-      '@mermaid-js/mermaid-zenuml': ^1.0.0
-      mermaid: ^11.0.0 || ^12.0.0
+      '@mermaid-js/mermaid-zenuml': ^0.2.3 || ^1.0.0
+      mermaid: ^11.0.0 || ^12.0.0 || ^13.0.0
       vue: ^3.0.0
     peerDependenciesMeta:
       '@mermaid-js/mermaid-zenuml':
@@ -5933,6 +5937,8 @@ snapshots:
     dependencies:
       prelude-ls: 1.2.1
 
+  type-fest@4.41.0: {}
+
   typed-array-buffer@1.0.3:
     dependencies:
       call-bound: 1.0.4
@@ -6099,9 +6105,10 @@ snapshots:
       fsevents: 2.3.3
       less: 4.9.1(supports-color@7.2.0)
 
-  vitepress-mermaid-renderer@1.2.3(mermaid@13.0.0)(vue@3.5.44(typescript@6.0.3)):
+  vitepress-mermaid-renderer@1.3.0(mermaid@13.0.0)(vue@3.5.44(typescript@6.0.3)):
     dependencies:
       mermaid: 13.0.0
+      type-fest: 4.41.0
       vue: 3.5.44(typescript@6.0.3)
 
   vitepress-plugin-51la@0.1.3(vitepress@2.0.0-alpha.21(less@4.9.1(supports-color@7.2.0))(postcss@8.5.31)(typescript@6.0.3)):
