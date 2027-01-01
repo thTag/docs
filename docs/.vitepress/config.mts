@@ -145,6 +145,13 @@ export default defineConfig({
         ]
       },
       {
+        text: '🧰 项目文档',
+        items: [
+          { text: 'GitHub 资源加速', link: '/guide/gh-on-cf' },
+          { text: 'Docker 镜像加速', link: '/guide/dhp' },
+        ]
+      },
+      {
         text: '叹号 Bot',
         items: [
           { text: '简介', link: '/bots/bots' },
