@@ -75,10 +75,20 @@ https://ghp.th-dd.top/https://github.com/OWNER/REPO/actions/runs/RUN_ID/artifact
 
 网页里的 GitHub 工件链接会自动改写为代理地址。
 
+#### Actions 日志
+
+提交检查的日志页链接（Actions 的 check id 就是 job id）会自动转成 API job logs 纯文本：
+
+```text
+https://ghp.th-dd.top/https://github.com/OWNER/REPO/commit/SHA/checks/CHECK_ID/logs
+```
+
+也可直接用 API 端点：整次 run 日志 `https://ghp.th-dd.top/https://api.github.com/repos/OWNER/REPO/actions/runs/RUN_ID/logs`（zip），单 job 日志 `https://ghp.th-dd.top/https://api.github.com/repos/OWNER/REPO/actions/jobs/JOB_ID/logs`（纯文本）。
+
 ### 支持范围
 
 - 文件与下载：raw / gist / LFS media、release 资产、源码 archive、codeload
-- GitHub API、Actions artifacts
+- GitHub API、Actions artifacts、Actions 日志（`/commit/SHA/checks/ID/logs` 自动转 API）
 - GitHub 网页代理（仓库首页、issues 等），页面里的 `github.com` 链接会改写为代理地址
 - GitHub Pages 公开站点（`*.github.io`）及 `PAGES_CUSTOM_HOSTS` 白名单里的自定义域名
 - GHCR 镜像
